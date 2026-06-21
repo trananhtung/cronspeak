@@ -1,0 +1,23 @@
+[package]
+name = "cronspeak"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Convert cron expressions into clear, human-readable English descriptions (like cronstrue / cron-descriptor). Zero-dependency, no_std."
+documentation = "https://docs.rs/cronspeak"
+repository = "https://github.com/trananhtung/cronspeak"
+homepage = "https://github.com/trananhtung/cronspeak"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["cron", "humanize", "schedule", "describe", "crontab"]
+categories = ["value-formatting", "no-std", "date-and-time", "parser-implementations"]
+authors = ["trananhtung"]
+exclude = ["/.github", "/.gitignore"]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
